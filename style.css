@@ -32,7 +32,7 @@ body {
 }
 .eyebrow {
   position: absolute; top: 17%; z-index: 3; display: flex; align-items: center; gap: 13px;
-  color: #71817e; font-size: 40px; letter-spacing: 3px; font-weight: 800;
+  color: #71817e; font-size: 20px; letter-spacing: 3px; font-weight: 700;
 }
 .eyebrow span { width: 28px; height: 1px; background: #9bbab2; }
 .photo {
