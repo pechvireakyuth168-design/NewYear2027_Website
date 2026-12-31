@@ -31,8 +31,8 @@ body {
   isolation: isolate; padding: 100px 20px 75px;
 }
 .eyebrow {
-  position: absolute; top: 17%; z-index: 3; display: flex; align-items: center; gap: 13px;
-  color: #71817e; font-size: 20px; letter-spacing: 3px; font-weight: 700;
+  position: absolute; top: 15%; z-index: 3; display: flex; align-items: center; gap: 13px;
+  color: #943b88; font-size: 20px; letter-spacing: 3px; font-weight: 700;
 }
 .eyebrow span { width: 28px; height: 1px; background: #9bbab2; }
 .photo {
