@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8faf9">
+  <title>Happy New Year 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="effects" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#">✳ <span>NEW YEAR 2027</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play music">
+      <span id="musicIcon">♫</span><span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main class="hero">
+    <div class="eyebrow"><span></span> A Little Message for vattey ♡<span></span></div>
+
+    <!-- Replace the image files in assets/images to use your own photos. -->
+    <div class="photo photo-left">
+      <img src="assets/images/photo-left.png" alt="Your New Year photo one"
+           onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')">
+      <span class="placeholder-label">YOUR PHOTO 01</span>
+    </div>
+    <div class="photo photo-right">
+      <img src="assets/images/photo-right.png" alt="Your New Year photo two"
+           onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')">
+      <span class="placeholder-label">YOUR PHOTO 02</span>
+    </div>
+
+    <section class="headline">
+      <p class="small-title">WISHING YOU A WONDERFUL</p>
+      <h1>HAPPY NEW YEAR</h1>
+      <div class="year">2027<span>✦</span></div>
+      <p class="message">You did your best this year, and that's more than enough.<br class="desktop-only">
+        May the new year bring you happiness, peace, and more reasons to smile. 💜</p>
+      <button class="wish-button" id="wishButton" type="button">MAKE A WISH <span>↗</span></button>
+    </section>
+
+    <div class="bottom-note">GOODBYE 2026 <i>✳</i> HELLO 2027</div>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/music/new-year.mp4" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

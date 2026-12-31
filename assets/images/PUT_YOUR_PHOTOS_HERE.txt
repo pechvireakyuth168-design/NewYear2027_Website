@@ -1,0 +1,1 @@
+Put photo-left.jpg and photo-right.jpg in this folder. Replace these with your own photos.
